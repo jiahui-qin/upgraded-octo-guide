@@ -1,8 +1,8 @@
 {
   "meta": {
     "user_id": "62818720",
-    "total_seen": 1879,
-    "last_crawl_at": "2026-11-18T02:01:29.548Z",
+    "total_seen": 1882,
+    "last_crawl_at": "2026-11-25T04:39:32.410Z",
     "crawl_mode": "incremental"
   },
   "movies": [
@@ -121655,7 +121655,7 @@
       "my_rating": 3,
       "my_date": "2026-11-14",
       "my_comment": "无聊又小气",
-      "my_comment_useful": null,
+      "my_comment_useful": 1,
       "poster": "posters/35725861.jpg",
       "detail": {
         "title": "302 Found",
@@ -121756,6 +121756,180 @@
         "runtime": null,
         "aka": [],
         "imdb": null
+      }
+    },
+    {
+      "subject_id": "1300064",
+      "title": "家有喜事",
+      "alt_title": "家有囍事",
+      "url": "https://movie.douban.com/subject/1300064/",
+      "poster_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p940263436.webp",
+      "my_rating": 3,
+      "my_date": "2026-11-24",
+      "my_comment": "年纪大了对无厘头电影不感兴趣了····",
+      "my_comment_useful": null,
+      "poster": "posters/1300064.jpg",
+      "detail": {
+        "title": "家有喜事 家有囍事",
+        "year": "1992",
+        "douban_rating": 8.5,
+        "rating_count": 330431,
+        "directors": [
+          "高志森"
+        ],
+        "writers": [
+          "谷德昭",
+          "蔡婷婷",
+          "张肇麟",
+          "杨振耀"
+        ],
+        "actors": [
+          "张国荣",
+          "周星驰",
+          "张曼玉",
+          "吴君如",
+          "黄百鸣",
+          "陈淑兰",
+          "毛舜筠",
+          "李香琴",
+          "关海山",
+          "黄光亮",
+          "李丽珍",
+          "辛德勤",
+          "周志辉",
+          "何佩仪",
+          "高志森",
+          "谷德昭",
+          "黄霑"
+        ],
+        "genres": [
+          "剧情",
+          "喜剧",
+          "爱情",
+          "家庭"
+        ],
+        "countries": [
+          "中国香港"
+        ],
+        "languages": [
+          "粤语"
+        ],
+        "release_dates": [
+          "1992-01-25(中国香港)"
+        ],
+        "runtime": "100分钟 / 106分钟(修复加长版)",
+        "aka": [
+          "All's Well, Ends Well",
+          "Family Happiness"
+        ],
+        "imdb": "tt0104553"
+      }
+    },
+    {
+      "subject_id": "37871209",
+      "title": "禁忌问卷",
+      "alt_title": "口に関するアンケート",
+      "url": "https://movie.douban.com/subject/37871209/",
+      "poster_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2931922044.webp",
+      "my_rating": 3,
+      "my_date": "2026-11-23",
+      "my_comment": "一般般不够吓人嘛",
+      "my_comment_useful": null,
+      "poster": "posters/37871209.jpg",
+      "detail": {
+        "title": "禁忌问卷 口に関するアンケート",
+        "year": "2026",
+        "douban_rating": 6.1,
+        "rating_count": 2670,
+        "directors": [
+          "清水崇"
+        ],
+        "writers": [
+          "清水崇"
+        ],
+        "actors": [
+          "板垣李光人",
+          "纲启永",
+          "吉川爱",
+          "笠原桃奈",
+          "森愁斗",
+          "西山智树"
+        ],
+        "genres": [
+          "恐怖"
+        ],
+        "countries": [
+          "日本"
+        ],
+        "languages": [
+          "日语"
+        ],
+        "release_dates": [
+          "2026-07-03(日本)"
+        ],
+        "runtime": "89分钟",
+        "aka": [
+          "关于嘴巴的调查问卷",
+          "关于口的问卷调查",
+          "Kuchi ni Kansuru Anketo"
+        ],
+        "imdb": "tt39029729"
+      }
+    },
+    {
+      "subject_id": "36847425",
+      "title": "可能的爱",
+      "alt_title": "가능한 사랑",
+      "url": "https://movie.douban.com/subject/36847425/",
+      "poster_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935488630.webp",
+      "my_rating": 3,
+      "my_date": "2026-11-22",
+      "my_comment": "再也不想着傍大款了",
+      "my_comment_useful": null,
+      "poster": "posters/36847425.jpg",
+      "detail": {
+        "title": "可能的爱 가능한 사랑",
+        "year": "2026",
+        "douban_rating": 8.6,
+        "rating_count": 81072,
+        "directors": [
+          "李沧东"
+        ],
+        "writers": [
+          "李沧东",
+          "吴政美"
+        ],
+        "actors": [
+          "全度妍",
+          "薛景求",
+          "赵寅成",
+          "赵汝贞",
+          "郑燮",
+          "曺柔理",
+          "崔珉"
+        ],
+        "genres": [
+          "剧情",
+          "爱情"
+        ],
+        "countries": [
+          "韩国"
+        ],
+        "languages": [
+          "韩语"
+        ],
+        "release_dates": [
+          "2026-09-06(威尼斯电影节)",
+          "2026-09-23(韩国)",
+          "2026-11-06(韩国网络)"
+        ],
+        "runtime": "166分钟",
+        "aka": [
+          "假如爱有如果(台)",
+          "可能的爱情",
+          "Possible Love"
+        ],
+        "imdb": "tt37803364"
       }
     }
   ]
