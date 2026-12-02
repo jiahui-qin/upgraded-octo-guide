@@ -1,8 +1,8 @@
 {
   "meta": {
     "user_id": "62818720",
-    "total_seen": 1882,
-    "last_crawl_at": "2026-11-25T04:39:32.410Z",
+    "total_seen": 1888,
+    "last_crawl_at": "2026-12-02T02:01:30.477Z",
     "crawl_mode": "incremental"
   },
   "movies": [
@@ -121930,6 +121930,360 @@
           "Possible Love"
         ],
         "imdb": "tt37803364"
+      }
+    },
+    {
+      "subject_id": "37168181",
+      "title": "峡湾",
+      "alt_title": "Fjord",
+      "url": "https://movie.douban.com/subject/37168181/",
+      "poster_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935830446.webp",
+      "my_rating": 4,
+      "my_date": "2026-12-01",
+      "my_comment": "这也难办，那也难办，总是难办",
+      "my_comment_useful": null,
+      "poster": "posters/37168181.jpg",
+      "detail": {
+        "title": "峡湾 Fjord",
+        "year": "2026",
+        "douban_rating": 8,
+        "rating_count": 14056,
+        "directors": [
+          "克里斯蒂安·蒙吉"
+        ],
+        "writers": [
+          "克里斯蒂安·蒙吉"
+        ],
+        "actors": [
+          "塞巴斯蒂安·斯坦",
+          "雷娜特·赖因斯夫",
+          "丽莎·卡勒希德",
+          "艾伦·多丽特·彼得森",
+          "丽莎·洛文·孔斯利",
+          "亨里克·伦德·奥尔森",
+          "瓦妮莎·塞班",
+          "克里斯蒂安·鲁贝克",
+          "马库斯·斯卡斯·通塞斯",
+          "欧文德·温斯塔德·克斯鲁德",
+          "埃里克·黑维尔",
+          "哈尔格耶尔德·比尔克耶兰",
+          "巴尔泰克·卡明斯基",
+          "安妮·库克茵",
+          "阿德里安·蒂蒂耶尼"
+        ],
+        "genres": [
+          "剧情",
+          "惊悚"
+        ],
+        "countries": [
+          "罗马尼亚",
+          "法国",
+          "挪威",
+          "丹麦",
+          "芬兰",
+          "瑞典"
+        ],
+        "languages": [
+          "英语",
+          "罗马尼亚语",
+          "挪威语",
+          "瑞典语"
+        ],
+        "release_dates": [
+          "2026-05-18(戛纳电影节)",
+          "2026-06-13(罗马尼亚)",
+          "2026-08-19(法国)",
+          "2026-09-04(挪威)",
+          "2026-10-02(瑞典)"
+        ],
+        "runtime": "146分钟",
+        "aka": [
+          "谁偷走了我的孩子(港)",
+          "完美家庭风暴(台)"
+        ],
+        "imdb": "tt35410859"
+      }
+    },
+    {
+      "subject_id": "35811064",
+      "title": "欢迎来龙餐馆",
+      "alt_title": null,
+      "url": "https://movie.douban.com/subject/35811064/",
+      "poster_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935109312.webp",
+      "my_rating": 4,
+      "my_date": "2026-12-01",
+      "my_comment": "拍摄的时候想了很多，像是一个旁观者又是一个参与者，这个题材拍的挺好的",
+      "my_comment_useful": null,
+      "poster": "posters/35811064.jpg",
+      "detail": {
+        "title": "欢迎来龙餐馆",
+        "year": "2026",
+        "douban_rating": 8.7,
+        "rating_count": 850084,
+        "directors": [
+          "文牧野"
+        ],
+        "writers": [
+          "文牧野",
+          "郎群力",
+          "钟伟"
+        ],
+        "actors": [
+          "沈腾",
+          "蒋奇明",
+          "奥马尔·谢里夫",
+          "李治廷",
+          "谢里夫·萨比",
+          "艾哈迈德·塞利姆",
+          "法鲁克·穆罕穆德",
+          "拉塞尔·希利",
+          "奈拉·阿克西姆",
+          "卡尔玛·哈齐姆",
+          "苇青",
+          "张熙唯"
+        ],
+        "genres": [
+          "剧情",
+          "战争"
+        ],
+        "countries": [
+          "中国大陆"
+        ],
+        "languages": [
+          "汉语普通话",
+          "阿拉伯语",
+          "英语"
+        ],
+        "release_dates": [
+          "2026-08-11(中国大陆)"
+        ],
+        "runtime": "140分钟",
+        "aka": [
+          "Once Upon a Time in the Middle East"
+        ],
+        "imdb": "tt34386754"
+      }
+    },
+    {
+      "subject_id": "37305697",
+      "title": "蚊子杯：最后一役",
+      "alt_title": "The Mosquito Bowl",
+      "url": "https://movie.douban.com/subject/37305697/",
+      "poster_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935699033.webp",
+      "my_rating": 3,
+      "my_date": "2026-11-30",
+      "my_comment": "这怎么冲到7.3的···",
+      "my_comment_useful": null,
+      "poster": "posters/37305697.jpg",
+      "detail": {
+        "title": "蚊子杯：最后一役 The Mosquito Bowl",
+        "year": "2026",
+        "douban_rating": 7.3,
+        "rating_count": 2873,
+        "directors": [
+          "彼得·博格"
+        ],
+        "writers": [
+          "彼得·博格",
+          "马克·L·史密斯"
+        ],
+        "actors": [
+          "尼古拉斯·加利齐纳",
+          "比尔·斯卡斯加德",
+          "雷·尼科尔森",
+          "汤姆·弗朗西斯",
+          "彼得·博格",
+          "史蒂文·麦考马克",
+          "史泰西·克劳森",
+          "艾拉·纽顿",
+          "萝拉·邦德",
+          "Brodie Henson",
+          "欧佳·佩斯塔",
+          "Asabi Goodman",
+          "多米尼克·博加特",
+          "Claudia Ware",
+          "雅各布·霍胡阿"
+        ],
+        "genres": [
+          "剧情",
+          "历史",
+          "战争"
+        ],
+        "countries": [
+          "美国"
+        ],
+        "languages": [
+          "英语"
+        ],
+        "release_dates": [
+          "2026-10-30(美国)",
+          "2026-11-25(美国网络)"
+        ],
+        "runtime": "127分钟",
+        "aka": [
+          "蚊子碗",
+          "The Mosquito Bowl: A Game of Life and Death in World War II",
+          "The Mosquito Bowl"
+        ],
+        "imdb": "tt36413910"
+      }
+    },
+    {
+      "subject_id": "34858084",
+      "title": "超越无限两分钟",
+      "alt_title": "ドロステのはてで僕ら",
+      "url": "https://movie.douban.com/subject/34858084/",
+      "poster_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2915106944.webp",
+      "my_rating": 4,
+      "my_date": "2026-11-27",
+      "my_comment": "愉快的小品",
+      "my_comment_useful": null,
+      "poster": "posters/34858084.jpg",
+      "detail": {
+        "title": "超越无限两分钟 ドロステのはてで僕ら",
+        "year": "2020",
+        "douban_rating": 7.2,
+        "rating_count": 3082,
+        "directors": [
+          "山口淳太"
+        ],
+        "writers": [
+          "上田诚"
+        ],
+        "actors": [
+          "角田贵志",
+          "诹访雅",
+          "中川晴树",
+          "本多力",
+          "朝仓亚纪"
+        ],
+        "genres": [
+          "喜剧",
+          "科幻"
+        ],
+        "countries": [
+          "日本"
+        ],
+        "languages": [
+          "日语"
+        ],
+        "release_dates": [
+          "2020-04-25(日本)"
+        ],
+        "runtime": "70分钟",
+        "aka": [
+          "超越无限2分钟(台)",
+          "Droste no hate de bokura",
+          "Beyond The Infinite Two Minutes"
+        ],
+        "imdb": "tt14500584"
+      }
+    },
+    {
+      "subject_id": "36300768",
+      "title": "别流淌呀，河水",
+      "alt_title": "リバー、流れないでよ",
+      "url": "https://movie.douban.com/subject/36300768/",
+      "poster_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2903457370.webp",
+      "my_rating": 4,
+      "my_date": "2026-11-27",
+      "my_comment": "可爱的电影，适合下午看",
+      "my_comment_useful": null,
+      "poster": "posters/36300768.jpg",
+      "detail": {
+        "title": "别流淌呀，河水 リバー、流れないでよ",
+        "year": "2023",
+        "douban_rating": 7.2,
+        "rating_count": 6601,
+        "directors": [
+          "山口淳太"
+        ],
+        "writers": [
+          "上田诚"
+        ],
+        "actors": [
+          "藤谷理子",
+          "鸟越裕贵",
+          "本上真奈美",
+          "近藤芳正",
+          "早织",
+          "久保史绪里"
+        ],
+        "genres": [
+          "喜剧",
+          "科幻"
+        ],
+        "countries": [
+          "日本"
+        ],
+        "languages": [
+          "日语"
+        ],
+        "release_dates": [
+          "2023-06-23(日本)"
+        ],
+        "runtime": "86分钟",
+        "aka": [
+          "河边沟流流(港)",
+          "无限泡汤两分钟(台)",
+          "River"
+        ],
+        "imdb": "tt27695005"
+      }
+    },
+    {
+      "subject_id": "38643086",
+      "title": "一切如你所见",
+      "alt_title": "You Can See Everything",
+      "url": "https://movie.douban.com/subject/38643086/",
+      "poster_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936729175.webp",
+      "my_rating": 3,
+      "my_date": "2026-11-27",
+      "my_comment": "这一男一女怎么回事，只能说是困惑",
+      "my_comment_useful": null,
+      "poster": "posters/38643086.jpg",
+      "detail": {
+        "title": "一切如你所见 You Can See Everything",
+        "year": "2026",
+        "douban_rating": 8.6,
+        "rating_count": 28888,
+        "directors": [
+          "内森·菲尔德",
+          "兰斯·奥本海姆"
+        ],
+        "writers": [],
+        "actors": [
+          "伊丽莎白·霍姆斯",
+          "内森·菲尔德",
+          "比利·埃文斯",
+          "阿曼达·塞弗里德",
+          "克里斯托弗·阿波特",
+          "兰斯·奥本海姆",
+          "加里·维尔姆斯",
+          "菲利普·安德瑞·波铁洛",
+          "尼克·乔克西"
+        ],
+        "genres": [
+          "纪录片",
+          "犯罪"
+        ],
+        "countries": [
+          "美国"
+        ],
+        "languages": [
+          "英语"
+        ],
+        "release_dates": [
+          "2026-09-06(特柳赖德电影节)",
+          "2026-10-16(美国)"
+        ],
+        "runtime": "174分钟",
+        "aka": [
+          "袒裎相见(台)",
+          "你能看见一切",
+          "你能看到一切"
+        ],
+        "imdb": "tt45368240"
       }
     }
   ]
